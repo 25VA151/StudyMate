@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyMate - Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>StudyMate 📚</h1>
+    <button id="themeBtn">🌙 Dark Mode</button>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>Welcome to StudyMate!</h2>
+        <p>Plan your studies. Track your progress. Achieve your goals.</p>
+    </section>
+
+    <section class="stats">
+        <div class="card">
+            <h3>Total Tasks</h3>
+            <p id="totalTasks">0</p>
+        </div>
+        <div class="card">
+            <h3>Completed</h3>
+            <p id="completedTasks">0</p>
+        </div>
+        <div class="card">
+            <h3>Pending</h3>
+            <p id="pendingTasks">0</p>
+        </div>
+    </section>
+
+    <section class="planner">
+        <h2>My Study Tasks</h2>
+
+        <form id="taskForm">
+            <input type="text" id="taskInput"
+                   placeholder="Enter your study task" required>
+
+            <input type="date" id="taskDate" required>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <section class="timer">
+        <h2>Pomodoro Study Timer</h2>
+        <h1 id="timerDisplay">25:00</h1>
+
+        <button id="startBtn">Start</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 StudyMate | Study Smart, Not Hard</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
