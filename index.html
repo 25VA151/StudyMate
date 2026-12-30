@@ -37,14 +37,20 @@
     <section class="planner">
         <h2>My Study Tasks</h2>
 
-        <form id="taskForm">
-            <input type="text" id="taskInput"
-                   placeholder="Enter your study task" required>
+      <form id="taskForm">
+    <input type="text" id="taskInput"
+           placeholder="Enter your study task" required>
 
-            <input type="date" id="taskDate" required>
+    <input type="date" id="taskDate" required>
 
-            <button type="submit">Add Task</button>
-        </form>
+    <select id="taskPriority" required>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+        <option value="Low">Low Priority</option>
+    </select>
+
+    <button type="submit">Add Task</button>
+</form>
 
         <ul id="taskList"></ul>
     </section>
